@@ -1,0 +1,5 @@
+{
+  "name": "Perfect Circle",
+  "description": "Test your precision by trying to draw a perfect circle. How close to 100% can you get?",
+  "requestFramePermissions": []
+}
